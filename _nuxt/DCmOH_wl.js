@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+var e=e=>!!e?.lock||/lock|null|(black hole)/i.test(e?.mark||``);function t(t){if(t?.is_locked)return!0;let n=(t?.pair_holders_rank||[]).filter(e),r=n.reduce((e,t)=>e+Number(t?.quantity),0);return n.length>0&&r/Number(t?.pair_total)>.001}export{t};
